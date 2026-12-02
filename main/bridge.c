@@ -226,6 +226,6 @@ esp_err_t bridge_start(const char *homepod_ip)
         return e;
     }
     if (xTaskCreate(bridge_task, "bridge", 12288, NULL, 6, NULL) != pdPASS) return ESP_ERR_NO_MEM;
-    ESP_LOGI(TAG, "scheda audio USB pronta: collega la porta USB nativa al PC e scegli \"Pennetta AirPlay\" come uscita audio");
+    ESP_LOGI(TAG, "scheda audio USB pronta: collega la porta USB nativa al PC e scegli \"Pennetta Bridge\" come uscita audio");
     return ESP_OK;
 }

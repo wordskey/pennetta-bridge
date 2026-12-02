@@ -1,11 +1,11 @@
-# Pennetta AirPlay
+# Pennetta Bridge
 
 [Italiano](#italiano) · [English](#english)
 
 ## Italiano
 
 Firmware per **ESP32-S3** che trasforma una pennetta USB in un **ponte verso AirPlay 2**:
-si presenta al computer come una scheda audio USB ("Pennetta AirPlay") e manda l'audio, in
+si presenta al computer come una scheda audio USB ("Pennetta Bridge") e manda l'audio, in
 streaming cifrato, a un **HomePod** (in futuro anche ad altri ricevitori AirPlay 2).
 
 > **Stato: sperimentale.** Funziona con un HomePod mini (firmware 27.x) da Windows. Non e' un

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Pennetta AirPlay - passo 1: Wi-Fi + GET /info all'HomePod.
+// Pennetta Bridge - passo 1: Wi-Fi + GET /info all'HomePod.
 // Corrisponde ai primi passaggi di homepod_ref.py.
 #include <ctype.h>
 #include <errno.h>
@@ -174,7 +174,7 @@ void app_main(void)
         e = nvs_flash_init();
     }
     ESP_ERROR_CHECK(e);
-    ESP_LOGI(TAG, "Pennetta AirPlay - passi 1-3: Wi-Fi, abbinamento, sessione");
+    ESP_LOGI(TAG, "Pennetta Bridge - passi 1-3: Wi-Fi, abbinamento, sessione");
 
     if (psa_crypto_init() != PSA_SUCCESS) {
         ESP_LOGE(TAG, "psa_crypto_init fallita");

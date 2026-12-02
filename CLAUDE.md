@@ -1,4 +1,4 @@
-# Pennetta AirPlay
+# Pennetta Bridge
 
 Firmware ESP32-S3 per una pennetta che si presenta come scheda audio USB e manda
 l'audio a HomePod (e in futuro ad altri ricevitori AirPlay 2). Progetto destinato
@@ -84,7 +84,7 @@ Rispondi all'utente in italiano, con spiegazioni chiare e passi uno alla volta.
 - [x] Scheda audio USB -> HomePod (bridge.c, stream.c, third_party/usb_device_uac): funziona da
       Windows (2026-12-01). Porta USB NATIVA al PC; la porta di programmazione (usbmodem) al Mac.
       Driver UAC2 di Espressif copiato in `third_party/` (override_path in main/idf_component.yml)
-      con tre modifiche: nome uscita = "Pennetta AirPlay" (stringhe 4 e 5), feedback a frequenza
+      con tre modifiche: nome uscita = "Pennetta Bridge" (stringhe 4 e 5), feedback a frequenza
       fissa (FIFO_COUNT faceva suonare il PC allo 0,6% troppo piano -> buffer vuoto -> gracchi),
       lettura di tutto il FIFO a ogni turno. Dopo la correzione: 176.4 KB/s esatti, buffer stabile
       a ~75 ms, zero silenzi inseriti. Il numero di serie USB (CONFIG_UAC_TUSB_SERIAL_NUM) va
@@ -111,7 +111,9 @@ Rispondi all'utente in italiano, con spiegazioni chiare e passi uno alla volta.
       - (fatto) i dati privati sono in CLAUDE.local.md, escluso da git;
       - licenza GPLv3 (LICENSE), SPDX nei sorgenti; third_party/usb_device_uac e' Apache-2.0
         (tenere license.txt), TinyUSB e' MIT, mbedTLS Apache-2.0: compatibili con la GPLv3;
-      - nome "Pennetta AirPlay": "AirPlay" e' marchio Apple, da rivedere prima della vendita;
+      - nome "Pennetta Bridge" (scelto il 2026-12-02, prima era "Pennetta AirPlay"): "AirPlay" e "HomePod" sono
+        marchi Apple, da non usare nel nome del prodotto, solo per descrivere la compatibilita'
+        ("non affiliato ne' approvato da Apple"); verificare il marchio "Pennetta" (UIBM/EUIPO) e il dominio;
       - VID/PID USB 0x303A:0x8000 sono di prova Espressif: per la vendita serve un PID proprio;
       - README con collegamenti, build, e il fatto che e' un'implementazione non ufficiale.
       Hardware: nella versione finale c'e' una sola USB (la nativa, usata da TinyUSB per l'audio):
