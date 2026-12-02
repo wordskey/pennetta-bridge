@@ -1,0 +1,9 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+main/config.h
+CLAUDE.local.md
+.DS_Store
+*.bak
+__pycache__/
